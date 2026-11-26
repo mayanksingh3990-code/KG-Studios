@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>KG Studios — Minecraft Plugins, Fabric Mods &amp; Software</title>
+  <meta name="description"
+    content="KG Studios by Mayank Kumar Singh builds custom Minecraft Paper/Spigot plugins, Fabric mods, and web integrations.">
+  <meta name="author" content="Mayank Kumar Singh">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kg-studios.vercel.app/">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon"
+    href="https://cdn.modrinth.com/data/sAFjXJnZ/fdabc105bfc806b6421e0a079e0b20f601bdac22_96.webp">
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KG Studios">
+  <meta property="og:title" content="KG Studios — Minecraft Plugins, Fabric Mods &amp; Software">
+  <meta property="og:description"
+    content="Independent studio founded by Mayank Kumar Singh. Custom Paper/Spigot plugins, Fabric mods, and web integrations.">
+  <meta property="og:url" content="https://kg-studios.vercel.app/">
+  <meta property="og:image" content="https://kg-studios.vercel.app/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KG Studios — We build tools for better servers.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KG Studios — Minecraft Plugins, Fabric Mods &amp; Software">
+  <meta name="twitter:description"
+    content="Independent studio founded by Mayank Kumar Singh. Custom Paper/Spigot plugins, Fabric mods, and web integrations.">
+  <meta name="twitter:image" content="https://kg-studios.vercel.app/og-preview.png">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "KG Studios",
+    "url": "https://kg-studios.vercel.app/",
+    "email": "mailto:mauyankkumar1010@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Mayank Kumar Singh",
+      "sameAs": [
+        "https://github.com/mayanksingh3990-code",
+        "https://www.curseforge.com/members/kinggaming2010/projects"
+      ]
+    },
+    "sameAs": [
+      "https://modrinth.com/organization/kg-studios",
+      "https://www.curseforge.com/members/kinggaming2010/projects",
+      "https://github.com/mayanksingh3990-code/KG-Studios"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">KG<span>·</span></span>
+      <span class="brand-name">
+        KG STUDIOS
+        <small>INDEPENDENT DEVELOPMENT</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a class="nav-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse" aria-hidden="true"></span> MINECRAFT • MODDING • SOFTWARE</div>
+        <h1 id="main-content" tabindex="-1">We build tools<br>for <span class="gradient-text">better servers.</span></h1>
+        <p class="hero-lede">
+          Custom Minecraft plugins, Fabric mods and web integrations — built to solve real problems for server owners
+          and communities.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="proof-line"><span class="proof-dot" aria-hidden="true"></span> Published projects on Modrinth &amp; CurseForge</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract code and Minecraft development illustration">
+        <div class="visual-grid" aria-hidden="true"></div>
+        <div class="code-window">
+          <div class="window-top">
+            <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+            <b>plugin.yml</b>
+          </div>
+          <pre tabindex="0" aria-label="Sample plugin.yml configuration"><code><i>name</i>: <em>KGStudios</em>
+<i>version</i>: <em>1.0.0</em>
+<i>main</i>: <strong>studio.kg.Main</strong>
+<i>api-version</i>: <em>'1.21'</em>
+
+<span class="code-comment"># Built for your server.</span>
+<span class="code-keyword">onEnable</span>() {
+  <span class="code-fn">registerFeatures</span>();
+  <span class="code-fn">loadConfiguration</span>();
+}</code></pre>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon" aria-hidden="true">⌘</span> Java · Paper</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon green" aria-hidden="true">◆</span> Fabric · Web</div>
+        <div class="orb" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Capabilities Ticker -->
+    <section class="ticker" aria-label="Capabilities">
+      <div>
+        JAVA DEVELOPMENT <b>✳</b>
+        PAPER / SPIGOT <b>✳</b>
+        FABRIC MODS <b>✳</b>
+        WEB INTEGRATIONS <b>✳</b>
+        JAVA DEVELOPMENT <b>✳</b>
+        PAPER / SPIGOT <b>✳</b>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section-wrap section" id="work">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">01 / SELECTED WORK</div>
+          <h2>Built, published<br>and <span class="gradient-text">used.</span></h2>
+        </div>
+        <p>
+          Explore projects published by KG Studios. Each project is a practical example of shipping and maintaining
+          software for the Minecraft community.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-feature">
+          <div class="project-art art-xray art-has-shot">
+            <div class="art-label" aria-hidden="true">CLIENT-SIDE MOD</div>
+            <div class="cube cube-a" aria-hidden="true"></div>
+            <div class="cube cube-b" aria-hidden="true"></div>
+            <div class="cube cube-c" aria-hidden="true"></div>
+            <div class="art-caption" aria-hidden="true">XRAY<br><b>VISION+</b></div>
+            <img class="project-shot"
+              src="https://cdn.modrinth.com/data/y6Ti3bdv/images/29fb0e28d1a89c6048b98c7c84dbce1ce93bff68_350.webp"
+              alt="Xray Vision+ in-game configuration menu screenshot"
+              width="350" height="219" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </div>
+          <div class="project-info">
+            <div class="tag-row">
+              <span class="tag">FABRIC</span>
+              <span class="tag">UTILITY</span>
+              <span class="project-stat" data-project-downloads="xray-vision-plus">~50.3K downloads</span>
+            </div>
+            <h3>Xray Vision+</h3>
+            <p>A published Minecraft utility project. Visit the project page for supported versions, features and downloads.</p>
+            <a class="text-link" href="https://modrinth.com/mod/xray-vision-plus" target="_blank" rel="noreferrer">
+              Explore on Modrinth ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-performance art-has-shot">
+            <div class="art-label" aria-hidden="true">PERFORMANCE</div>
+            <div class="speed-ring" aria-hidden="true"><span>FPS</span></div>
+            <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <img class="project-shot"
+              src="https://media.forgecdn.net/avatars/thumbnails/1694/257/256/256/639075461225159117.png"
+              alt="PotatoMode – Smart FPS Booster official project artwork"
+              width="256" height="256" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </div>
+          <div class="project-info">
+            <div class="tag-row">
+              <span class="tag">OPTIMISATION</span>
+              <span class="project-stat" data-project-downloads="potatomode">~11.1K downloads</span>
+            </div>
+            <h3>PotatoMode</h3>
+            <p>Performance-focused project showcasing practical client-side optimisation work.</p>
+            <a class="text-link" href="https://www.curseforge.com/minecraft/mc-mods/potatomode-smart-fps-booster"
+              target="_blank" rel="noreferrer">
+              Explore on CurseForge ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-shield art-has-shot">
+            <div class="art-label" aria-hidden="true">SERVER-SIDE</div>
+            <div class="shield" aria-hidden="true">⬡</div>
+            <div class="shield-lines" aria-hidden="true"></div>
+            <img class="project-shot"
+              src="https://cdn.modrinth.com/data/oUumd5an/images/ca5f69d57f3fe1fed02bcd9906af26bab38e4e31_350.webp"
+              alt="Anti Xray++ obfuscating hidden ores against X-Ray in Minecraft"
+              width="350" height="228" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </div>
+          <div class="project-info">
+            <div class="tag-row">
+              <span class="tag">PAPER / SPIGOT</span>
+              <span class="project-stat" data-project-downloads="anti-xray-plus">~3.2K downloads</span>
+            </div>
+            <h3>Anti Xray++</h3>
+            <p>A server-side project that demonstrates experience with Minecraft server tooling.</p>
+            <a class="text-link" href="https://modrinth.com/plugin/anti-xray-plus" target="_blank" rel="noreferrer">
+              Explore on Modrinth ↗
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Compact Studio Statistics -->
+      <dl class="studio-stats" aria-label="Verified studio release figures">
+        <div class="stat-item">
+          <dt data-total-label>Verified downloads</dt>
+          <dd data-total-downloads>~64.6K+</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Featured releases</dt>
+          <dd>3 public tools</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Distribution</dt>
+          <dd>Modrinth &amp; CurseForge</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Core stack</dt>
+          <dd>Paper · Fabric · Web</dd>
+        </div>
+      </dl>
+
+      <div class="all-projects">
+        <a class="button button-outline" href="https://modrinth.com/organization/kg-studios" target="_blank"
+          rel="noreferrer">
+          View KG Studios on Modrinth ↗
+        </a>
+        <a class="button button-outline" href="https://www.curseforge.com/members/kinggaming2010/projects" target="_blank"
+          rel="noreferrer">
+          View all CurseForge projects ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-muted" id="services">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">02 / WHAT WE DO</div>
+            <h2>Development that<br><span class="gradient-text">gets the job done.</span></h2>
+          </div>
+          <p>
+            Clear scope, practical solutions and maintainable code. Start with a small task and expand when it makes
+            sense.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <div class="service-icon" aria-hidden="true">⌘</div>
+            <h3>Custom Minecraft plugins</h3>
+            <p>Paper / Spigot features, commands, GUIs, gameplay systems, integrations and bug fixes.</p>
+            <div class="service-foot">JAVA · PAPER · SPIGOT</div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">02</div>
+            <div class="service-icon" aria-hidden="true">◇</div>
+            <h3>Fabric mod development</h3>
+            <p>Client-side utilities, HUD features, configuration, compatibility fixes and custom mod features.</p>
+            <div class="service-foot">JAVA · FABRIC</div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <div class="service-icon" aria-hidden="true">⌁</div>
+            <h3>Web &amp; API integrations</h3>
+            <p>Responsive websites, server dashboards, API connections and automation prototypes.</p>
+            <div class="service-foot">HTML · CSS · JAVASCRIPT</div>
+          </article>
+        </div>
+
+        <p class="service-note">
+          Every project is assessed individually. Final price and delivery date are agreed after requirements are clear.
+        </p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section section-wrap" id="process">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">03 / HOW WE WORK</div>
+          <h2>Simple from<br><span class="gradient-text">brief to build.</span></h2>
+        </div>
+        <p>
+          No vague promises. We agree on what needs to be built, how success is measured and when each milestone is due.
+        </p>
+      </div>
+
+      <div class="process-list">
+        <div class="process-item">
+          <span>01</span>
+          <div>
+            <h3>Tell us what you need</h3>
+            <p>Share your idea, server version, required features and any existing code or plugins.</p>
+          </div>
+          <b>BRIEF</b>
+        </div>
+
+        <div class="process-item">
+          <span>02</span>
+          <div>
+            <h3>Confirm scope &amp; quote</h3>
+            <p>We clarify deliverables, exclusions, price, timeline and revision limits before work begins.</p>
+          </div>
+          <b>AGREEMENT</b>
+        </div>
+
+        <div class="process-item">
+          <span>03</span>
+          <div>
+            <h3>Build &amp; test</h3>
+            <p>Development is tested against the agreed environment and requirements.</p>
+          </div>
+          <b>DELIVERY</b>
+        </div>
+
+        <div class="process-item">
+          <span>04</span>
+          <div>
+            <h3>Handover</h3>
+            <p>You receive the agreed files, setup notes and any included support.</p>
+          </div>
+          <b>HANDOFF</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder -->
+    <section class="section section-muted" id="founder">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">04 / FOUNDER</div>
+            <h2>Built independently by<br><span class="gradient-text">Mayank Kumar Singh.</span></h2>
+          </div>
+          <p>
+            KG Studios is an independent development studio led directly from initial brief through delivery.
+          </p>
+        </div>
+
+        <article class="founder-card">
+          <div class="founder-main">
+            <img class="founder-badge"
+              src="https://cdn.modrinth.com/data/sAFjXJnZ/fdabc105bfc806b6421e0a079e0b20f601bdac22_96.webp"
+              alt="KG Studios emblem" width="96" height="96" loading="lazy" decoding="async"
+              referrerpolicy="no-referrer">
+            <div>
+              <h3>Mayank Kumar Singh</h3>
+              <p class="founder-role">FOUNDER &amp; INDEPENDENT DEVELOPER · KG STUDIOS</p>
+              <p class="founder-bio">
+                Focused on independent software engineering and Minecraft development — crafting server-side Paper and
+                Spigot plugins, client-side Fabric utility and performance mods, and practical web integrations shipped
+                under KG Studios (<code>kinggaming2010</code>).
+              </p>
+            </div>
+          </div>
+
+          <div class="founder-links">
+            <a class="button button-outline" href="https://github.com/mayanksingh3990-code" target="_blank"
+              rel="noreferrer">
+              GitHub profile ↗
+            </a>
+            <a class="button button-outline" href="https://github.com/mayanksingh3990-code/KG-Studios" target="_blank"
+              rel="noreferrer">
+              Website source on GitHub ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div class="contact-copy">
+          <div class="eyebrow">05 / START A PROJECT</div>
+          <h2>Have a server idea?<br><span class="gradient-text">Let's build it.</span></h2>
+          <p>Send a short brief. We'll review the requirements and let you know whether it's a good fit.</p>
+
+          <div class="contact-links">
+            <a class="contact-item" href="mailto:mauyankkumar1010@gmail.com">
+              <span>EMAIL</span>
+              <b>mauyankkumar1010@gmail.com</b>
+            </a>
+            <div class="contact-item">
+              <span>DISCORD</span>
+              <b>kinggaming2010</b>
+            </div>
+          </div>
+        </div>
+
+        <form class="brief-form" id="briefForm">
+          <div class="field-group">
+            <label for="brief-name">Your name</label>
+            <input id="brief-name" name="name" autocomplete="name" required placeholder="Server owner / team name">
+          </div>
+
+          <div class="field-group">
+            <label for="brief-service">What do you need?</label>
+            <select id="brief-service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Paper / Spigot plugin</option>
+              <option>Fabric mod</option>
+              <option>Website / dashboard</option>
+              <option>Bug fix / integration</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="brief-details">Project brief</label>
+            <textarea id="brief-details" name="brief" required rows="4"
+              placeholder="Minecraft version, features, deadline and budget (if known)"></textarea>
+          </div>
+
+          <button class="button button-primary form-submit" type="submit">Prepare project enquiry ↗</button>
+          <p class="form-hint" id="formHint" aria-live="polite">
+            This opens an email draft to mauyankkumar1010@gmail.com on your device, or message kinggaming2010 on Discord.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">KG<span>·</span></span>
+      <span class="brand-name">
+        KG STUDIOS
+        <small>INDEPENDENT DEVELOPMENT</small>
+      </span>
+    </a>
+
+    <p>Independent development studio · Founded by Mayank Kumar Singh</p>
+
+    <div class="footer-links">
+      <a href="https://modrinth.com/organization/kg-studios" target="_blank" rel="noreferrer">Modrinth</a>
+      <a href="https://www.curseforge.com/members/kinggaming2010/projects" target="_blank" rel="noreferrer">CurseForge</a>
+      <a href="https://github.com/mayanksingh3990-code" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="mailto:mauyankkumar1010@gmail.com">Email</a>
+    </div>
+
+    <small>© <span id="year"></span> KG Studios. Project availability and timelines are confirmed individually.</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
